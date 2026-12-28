@@ -103,4 +103,4 @@ IMDb award event data. Auto-updated nightly by GitHub Actions.
 | ev0004901 | Blackstar Film Festival |
 
 ---
-_Last updated December 27, 2026 16:27 UTC, duration 00:36:36_
+_Last updated December 28, 2026 20:20 UTC, duration 00:36:50_
